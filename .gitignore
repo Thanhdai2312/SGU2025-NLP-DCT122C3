@@ -33,12 +33,6 @@ Thumbs.db
 Desktop.ini
 
 # Data & artifacts
-dataset/
-dataset/data/task1/pairs
-dataset/data/task1/image_splits/*.txt
-dataset/data/task1/raw/**
-dataset/data/task1/tok/**
-dataset/data/task1/vocab/**
 models/
 checkpoints/
 outputs/
