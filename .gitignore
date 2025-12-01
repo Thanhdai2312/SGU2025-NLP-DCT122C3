@@ -33,6 +33,7 @@ Thumbs.db
 Desktop.ini
 
 # Data & artifacts
+dataset/
 dataset/data/task1/pairs
 dataset/data/task1/image_splits/*.txt
 dataset/data/task1/raw/**
