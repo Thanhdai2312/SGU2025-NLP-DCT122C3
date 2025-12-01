@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+.Python
+build/
+dist/
+pip-wheel-metadata/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Data & artifacts
+dataset/data/task1/pairs
+dataset/data/task1/image_splits/*.txt
+dataset/data/task1/raw/**
+dataset/data/task1/tok/**
+dataset/data/task1/vocab/**
+models/
+checkpoints/
+outputs/
+
+# Node (if any)
+node_modules/
