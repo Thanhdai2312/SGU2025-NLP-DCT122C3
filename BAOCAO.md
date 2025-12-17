@@ -5,6 +5,7 @@
 ## 1. Tổng quan công việc đã thực hiện
 
 - Điều chỉnh yêu cầu đồ án sang hướng dữ liệu en-de (Anh→Đức) phù hợp Multi30K.
+ - Repository: https://github.com/Thanhdai2312/SGU2025-NLP-DCT122C3
 - Chuẩn bị môi trường Python 3.13, cài đặt thư viện và mô hình tokenizer:
   - `pip install -r requirements.txt`
   - `spacy` models: `en_core_web_sm`, `de_core_news_sm`

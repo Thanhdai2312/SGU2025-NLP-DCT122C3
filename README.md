@@ -1,5 +1,7 @@
 # README – Tóm tắt bàn giao từ Bạn A (Data & Evaluation Engineer)
 
+Repo: https://github.com/Thanhdai2312/SGU2025-NLP-DCT122C3
+
 
 ## 1. Mục tiêu chung
 Triển khai dịch máy Anh→Đức (en-de) với mô hình Encoder–Decoder LSTM (context vector cố định). Bạn A đã hoàn thành toàn bộ phần xử lý dữ liệu và đánh giá nền tảng để Bạn B tập trung xây mô hình huấn luyện & suy luận.
